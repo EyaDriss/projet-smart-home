@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "116740455014",
+    "project_id": "maison-intelligente-38439",
+    "storage_bucket": "maison-intelligente-38439.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:116740455014:android:753fe004340e08d9054ba7",
+        "android_client_info": {
+          "package_name": "com.example.maisonintelligente"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAowXyNtdIWjseXs4xzBBHQ7bO6IT9h18I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
